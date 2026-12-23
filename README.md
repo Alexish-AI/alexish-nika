@@ -28,6 +28,12 @@ A Telegram assistant for sales teams. After a call, a sales rep can send Nika a 
 - Use conversation history, search the web and initiate a follow-up with the sales rep.
 - Suggest follow-up questions and draft replies. The sales rep reviews the wording and handles the customer conversation.
 
+## Feedback and contact
+
+[Discussions](https://github.com/Alexish-AI/alexish-nika/discussions) · [Ask a question](https://github.com/Alexish-AI/alexish-nika/discussions/new?category=q-a) · [Suggest an idea](https://github.com/Alexish-AI/alexish-nika/discussions/new?category=ideas) · [Report a bug](https://github.com/Alexish-AI/alexish-nika/issues/new)
+
+For private inquiries and business proposals, email [contact@alexish.ru](mailto:contact@alexish.ru).
+
 ---
 
 *This example is fictional. Source code and team conversations remain private.*
