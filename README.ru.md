@@ -28,6 +28,12 @@
 - Помнит контекст переписки, ищет информацию в сети и может первой написать менеджеру.
 - Помогает сформулировать следующий вопрос и подготовить письмо. Менеджер проверяет текст и сам общается с клиентом.
 
+## Обратная связь
+
+[Форум](https://github.com/Alexish-AI/alexish-nika/discussions) · [Задать вопрос](https://github.com/Alexish-AI/alexish-nika/discussions/new?category=q-a) · [Предложить идею](https://github.com/Alexish-AI/alexish-nika/discussions/new?category=ideas) · [Сообщить об ошибке](https://github.com/Alexish-AI/alexish-nika/issues/new)
+
+По личным вопросам и предложениям о сотрудничестве пишите на [contact@alexish.ru](mailto:contact@alexish.ru).
+
 ---
 
 *Пример вымышлен. В репозитории есть только описание проекта. Код и переписка остаются закрытыми.*
